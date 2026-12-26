@@ -21,8 +21,8 @@ public class ApiController {
   double total=all.stream().mapToDouble(x->x.amount==null?0:x.amount).sum();
   return Map.of("transactions",all.size(),"successful",success,"failed",failed,"openIncidents",open,
    "activeMerchants",merchants.findAll().stream().filter(x->x.active).count(),
-   "successRate",all.isEmpty()?0:Math.round(success*1000.0/all.size())/10.0,"volume",total,
-   "apiStatus","OPERATIONAL","avgResponseMs",184,"uptime","99.95%");
+    "successRate",all.isEmpty()?0:Math.round(success*1000.0/all.size())/10.0,"volume",total,
+    "apiStatus","AVAILABLE","demoData",true);
  }
  @GetMapping("/merchants") public List<Merchant> merchants(){return merchants.findByOrderByCreatedAtDesc();}
  @GetMapping("/merchants/{id}") public ResponseEntity<Merchant> getMerchant(@PathVariable Long id){
