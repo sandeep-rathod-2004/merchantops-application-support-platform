@@ -1,0 +1,11 @@
+MERCHANTOPS QUICK START
+Requirements: Java 17+, Maven 3.9+, Node.js 20+, npm 10+.
+1) Install the requirements above.
+2) Windows: double-click start-local-windows.bat
+   OR open two terminals:
+   Terminal 1: cd backend && mvnw.cmd spring-boot:run
+   Terminal 2: cd frontend && npm install && npm run dev
+3) Open http://localhost:5173
+4) Backend API: http://localhost:8080/api/health
+Default local database: H2 file database (no Oracle installation required).
+Oracle profile and deployment notes are in README.md.
